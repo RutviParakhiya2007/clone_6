@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-sans text-text-dark overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .btn-primary {
+    @apply inline-block px-6 sm:px-8 py-3 sm:py-4 bg-primary text-white font-semibold rounded-full transition-all duration-300 hover:bg-secondary hover:-translate-y-1 hover:shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply inline-block px-6 sm:px-8 py-3 sm:py-4 bg-transparent text-white font-semibold rounded-full border-2 border-white transition-all duration-300 hover:bg-white hover:text-dark-bg;
+  }
+  
+  .nav-link {
+    @apply text-white font-medium transition-colors duration-300 hover:text-primary py-2 block;
+  }
+  
+  .dropdown-menu {
+    @apply absolute top-full left-0 bg-dark-card min-w-[220px] shadow-xl rounded-lg py-2 opacity-0 invisible -translate-y-2 transition-all duration-300 mt-2;
+  }
+  
+  .dropdown:hover .dropdown-menu {
+    @apply opacity-100 visible translate-y-0;
+  }
+  
+  .dropdown-item {
+    @apply block px-6 py-2.5 text-dark-text transition-colors duration-300 hover:bg-white/10 hover:text-primary;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-xl;
+  }
+  
+  .whatsapp-float {
+    @apply fixed bottom-6 sm:bottom-8 right-6 sm:right-8 w-12 sm:w-14 h-12 sm:h-14 bg-whatsapp rounded-full flex items-center justify-center shadow-lg z-50 transition-all duration-300 hover:scale-110 hover:shadow-whatsapp/50 cursor-pointer;
+  }
+  
+  .whatsapp-float svg {
+    @apply w-6 sm:w-7 h-6 sm:h-7 fill-white;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .text-shadow-lg {
+    text-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+  
+  .gradient-overlay {
+    background: linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.4));
+  }
+}
